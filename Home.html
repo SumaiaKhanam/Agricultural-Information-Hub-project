@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agricultural Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg " style="background-color: #2E7D32;">
+      <div class="container">
+        <a class="navbar-brand" href="#">Agricultural Hub</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center " id="navbarSupportedContent">
+          <ul class="navbar-nav mb-2 mb-lg-0 ">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Home.html">Home</a>
+            </li>
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="Farming Guides.html">Farming Guides</a>
+            </li>
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="Crop Details.html">Crop Details</a>
+            </li>
+            <li class="nav-item mx-3 ">
+              <a class="nav-link" href="Pest Control.html">Pest Control</a>
+            </li>
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+            <button class="btn btn-danger" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container blur hero_content text-center">
+      <h1 class="fw-bold mt-4">Agricultural Information Hub</h1>
+      <p class="lead">Your trusted resource for smart and sustainable farming</p>
+       <a href="Farming Guides.html" class="btn btn-danger btn-lg mt-5">More Deatils</a>
+
+    </div>
+
+
+  </section>
+
+
+
+  <section>
+    <div class="container py-3">
+      <h1 class="text-center mt-2 fw-bold text-success">Featured</h1>
+      <div class="row g-4 mt-3">
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img class="border-bottom"
+              src="img/Farming Guides.png"
+              alt>
+            <div class="card-body">
+              <h4>Farming Guides</h4>
+              <p>Learn step-by-step farming
+                techniques.</p>
+              <a href="guides.html" class="btn btn-outline-success">View Deatils</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="img/Crop Details.png"
+              alt>
+            <div class="card-body">
+              <h4>Crop Details</h4>
+              <p>Find full details about crops &
+                cultivation.</p>
+              <a href="crops.html" class="btn btn-outline-success">View Deatils</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm h-100">
+            <img src="img/Pest Control.png" alt>
+            <div class="card-body">
+              <h4>Pest Control</h4>
+              <p>Organic & modern pest management tips.</p>
+              <a href="pests.html" class="btn btn-outline-success">View Deatils</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   
+  <footer class="bg-dark ">
+    <div class="container text-center text-light ">
+      <p>@Copyright 2025 Agricultural Information Hub</p>
+       <!-- It will show Date and Time -->
+                <p id="current-datetime" class="pb-3"></p>
+    </div>
+  </footer>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>AOS.init({
+            duration: 1000, once: true
+        });
+    </script>
+</body>
+
+</html>
